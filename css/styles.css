@@ -1,0 +1,51 @@
+body:not(.modal-open) .table tbody tr:hover {
+  background-color: #e8f5e8 !important;
+  transform: scale(1.02);
+  box-shadow: 0 2px 8px rgba(25, 135, 84, 0.15);
+  transition: all 0.3s ease;
+}
+
+.table tbody tr {
+  transition: all 0.3s ease;
+}
+
+.btn-outline-warning:hover {
+  transform: translateY(-1px);
+  transition: transform 0.2s ease;
+}
+
+.btn-danger:hover {
+  transform: translateY(-1px);
+  transition: transform 0.2s ease;
+}
+
+.btn-success:hover {
+  background-color: #1e7e34 !important;
+  border-color: #1c7430 !important;
+  transform: scale(1.05);
+  transition: all 0.2s ease;
+}
+
+.pagination .page-link:hover {
+  background-color: #1e7e34 !important;
+  border-color: #1c7430 !important;
+  transform: scale(1.1);
+  transition: all 0.2s ease;
+}
+
+.table-success th {
+  background-color: #198754 !important;
+  color: white !important;
+  border-color: #146c43 !important;
+}
+
+.card,
+.card-body {
+  border-radius: 15px !important;
+}
+
+.table-responsive,
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+}
